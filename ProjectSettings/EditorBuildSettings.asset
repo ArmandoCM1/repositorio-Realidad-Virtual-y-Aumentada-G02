@@ -6,6 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Fnaf_App.unity
-    guid: d9c0f195dae04a248b2ca1c74c97fc33
+    path: Assets/Practica2.unity
+    guid: 9051b11a0ce140d4ca5423fa4f31e3ec
   m_configObjects: {}
