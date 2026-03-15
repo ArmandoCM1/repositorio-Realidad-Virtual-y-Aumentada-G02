@@ -5,7 +5,6 @@ using UnityEngine;
 public class NewBehaviourScript : MonoBehaviour
 {
     public GameObject model;
-    public Color color2;
     // Start is called before the first frame update
     void Start()
     {
@@ -17,8 +16,9 @@ public class NewBehaviourScript : MonoBehaviour
     {
         
     }
-    public void ChangeColor() 
+    public void ChangeColor()
     {
-        model.GetComponent<Renderer>().material.color = color2;
+        Color colorAleatorio = Random.ColorHSV(0f, 1f, 0.7f, 1f, 0.7f, 1f);
+        model.GetComponent<Renderer>().material.color = colorAleatorio;
     }
 }

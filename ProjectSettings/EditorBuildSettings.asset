@@ -6,6 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Practica2.unity
-    guid: 9051b11a0ce140d4ca5423fa4f31e3ec
+    path: Assets/Practica3.unity
+    guid: 310bceb3bceaee845b458c5090c3b0bb
   m_configObjects: {}
