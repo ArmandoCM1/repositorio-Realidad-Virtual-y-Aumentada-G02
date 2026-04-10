@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="fnaf5" size="5.000000 6.414141" />
+    <ImageTarget name="fnaf4" size="4.000000 5.657459" />
+    <ImageTarget name="fnaf3" size="3.000000 4.042553" />
+    <ImageTarget name="fnaf2" size="2.000000 2.695652" />
+    <ImageTarget name="fnaf" size="1.000000 1.411685" />
+  </Tracking>
+</QCARConfig>

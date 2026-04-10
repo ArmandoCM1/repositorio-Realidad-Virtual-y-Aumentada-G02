@@ -1,24 +1,28 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class NewBehaviourScript : MonoBehaviour
+public class ChangeColor : MonoBehaviour
 {
     public GameObject model;
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
 
-    // Update is called once per frame
-    void Update()
+    public void ChangeColorNow()
     {
-        
-    }
-    public void ChangeColor()
-    {
+        // 🎲 Color aleatorio
         Color colorAleatorio = Random.ColorHSV(0f, 1f, 0.7f, 1f, 0.7f, 1f);
-        model.GetComponent<Renderer>().material.color = colorAleatorio;
+
+        // 🔥 Obtener TODOS los renderers del modelo
+        Renderer[] renderers = model.GetComponentsInChildren<Renderer>();
+
+        foreach (Renderer rend in renderers)
+        {
+            // ⚠️ Evitar errores si no tiene material
+            if (rend.material != null)
+            {
+                rend.material.color = colorAleatorio;
+            }
+        }
+
+        Debug.Log("Color cambiado en TODO Bonnie");
     }
 }
